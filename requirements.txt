@@ -11,7 +11,7 @@ python-dotenv==1.2.4
 pytz==2026.6
 rapidfuzz==3.14.7
 requests==2.34.2
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 scipy==1.18.1
 seaborn==0.13.2
 sentence_transformers==6.3.0
