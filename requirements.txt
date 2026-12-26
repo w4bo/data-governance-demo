@@ -7,7 +7,7 @@ opencv-python==5.1.0.95
 pandas==3.1.2
 PyPDF2==3.0.1
 pymongo==4.20.3
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 pytz==2026.6
 rapidfuzz==4.0.1
 requests==2.34.2
